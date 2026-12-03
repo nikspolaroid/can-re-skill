@@ -77,3 +77,7 @@ Different:
 - **Its own OBD2 DBC and a synthetic data generator, plus an e2e test.**
 - **Left out (yet): the Flask reference app and the OCR video workflow.** As an
   external reference you can use any time series converted to a sidecar CSV.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
