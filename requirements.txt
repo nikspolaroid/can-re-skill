@@ -1,0 +1,8 @@
+cantools>=39
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+python-can>=4.3
+# optional, only for a CSS Electronics CANsub adapter:
+# python-can-cansub
